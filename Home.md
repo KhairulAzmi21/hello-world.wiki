@@ -1,4 +1,4 @@
-<?php
+
 -apply[]
     -expense_claims[]
         -create.blade.php
